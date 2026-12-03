@@ -9,6 +9,8 @@ jobs:
    devsecops:
       runs-on: ubuntu-latest
       steps:
+         - name: Code Checkout
+           uses: actions/checkout@v7
+
          - name: Run Code Quality Workflow
            uses: ./.github/workflows/code-quality.yml
-           
