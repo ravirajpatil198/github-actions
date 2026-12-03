@@ -1,0 +1,14 @@
+name: DevSecOps
+
+on:
+   push:
+      branches:
+         - main
+
+jobs:
+   devsecops:
+      runs-on: ubuntu-latest
+      steps:
+         - name: Run Code Quality Workflow
+           uses: ./.github/workflows/code-quality.yml
+           
