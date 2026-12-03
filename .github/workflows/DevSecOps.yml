@@ -12,5 +12,5 @@ jobs:
          - name: Code Checkout
            uses: actions/checkout@v7
 
-         - name: Run Code Quality Workflow
-           uses: ./.github/workflows/code-quality.yml
+   code-quality:
+      uses: ./.github/workflows/code-quality.yml
