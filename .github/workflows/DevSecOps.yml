@@ -32,4 +32,7 @@ jobs:
    tests:
       uses: ./.github/workflows/code-test.yml
 
-      
+   docker-push:
+      needs: [code-quality, secret-scanning, dependency-scan, docker-checks, sonar-qube, tests]
+      uses: ./.github/workflows/docker-push.yml   
+      secrets: inherit
