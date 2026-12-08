@@ -20,3 +20,14 @@ jobs:
       
    dependency-scan:
       uses: ./.github/workflows/dependency-scan.yml
+   
+   docker-checks:
+    uses: ./.github/workflows/docker-scans.yml
+    secrets: inherit
+
+   sonar-qube:
+    uses: ./.github/workflows/sonar-scan.yml
+    secrets: inherit
+   
+   code-tests:
+    uses: ./.github/workflows/code-tests.yml
