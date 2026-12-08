@@ -35,4 +35,6 @@ jobs:
    docker-push:
       needs: [code-quality, secret-scanning, dependency-scan, docker-checks, sonar-qube, tests]
       uses: ./.github/workflows/docker-push.yml   
+      with:
+      image_tag: ${{ needs.prep.outputs.tag }}
       secrets: inherit
