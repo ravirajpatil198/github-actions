@@ -29,3 +29,7 @@ jobs:
     uses: ./.github/workflows/sonar-scan.yml
     secrets: inherit
    
+   tests:
+      uses: ./.github/workflows/code-test.yml
+
+      
