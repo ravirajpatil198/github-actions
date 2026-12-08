@@ -41,7 +41,7 @@ jobs:
           build-args: |
             VITE_OTEL_ENABLED=true
             VITE_OTEL_ENVIRONMENT=prod
-            VITE_APP_VERSION=${{ inputs.image_tag }}
+            VITE_APP_VERSION=${{ github.sha }}
           tags: |
-            ${{ vars.DOCKERHUB_USERNAME }}/devboard-${{ matrix.folders }}:${{ inputs.image_tag }}
+            ${{ vars.DOCKERHUB_USERNAME }}/devboard-${{ matrix.folders }}:${{ github.sha }}
             ${{ vars.DOCKERHUB_USERNAME }}/devboard-${{ matrix.folders }}:latest
